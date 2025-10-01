@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蘇軾在惠州 - 學習指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&display=swap');
+        body {
+            font-family: 'Noto Serif TC', serif;
+            background-color: #f7f7f0;
+            line-height: 1.8;
+        }
+        .container {
+            max-width: 800px;
+        }
+        .accordion-item {
+            border-radius: 0.75rem;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        .accordion-header {
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .accordion-header:hover {
+            background-color: #e5e5d1;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.7s ease-out, padding 0.5s ease-out;
+            background-color: #ffffff;
+        }
+        .accordion-content.open {
+            max-height: 1000px;
+            padding: 1.5rem;
+        }
+        .rotate-icon {
+            transition: transform 0.3s ease;
+        }
+        .accordion-header.active .rotate-icon {
+            transform: rotate(180deg);
+        }
+        h1 {
+            border-left: 6px solid #b79c78;
+        }
+    </style>
+</head>
+<body class="p-8">
+
+    <div class="container mx-auto bg-white p-6 md:p-10 rounded-xl shadow-lg mt-8 mb-8">
+        <h1 class="text-3xl md:text-4xl font-bold mb-6 pl-4 text-[#4a4a4a]">蘇軾在惠州：互動式學習指引</h1>
+        <p class="text-gray-600 mb-8 leading-relaxed">本指引根據課程講義整理而成，點擊各章節標題，即可展開並深入了解蘇軾在惠州的生活與心境。</p>
+        
+        <div id="accordion-container" class="space-y-4">
+            
+            <!-- Chapter 1 -->
+            <div class="accordion-item bg-stone-100">
+                <div class="accordion-header p-4 flex justify-between items-center bg-[#c7c7a3] text-gray-800 rounded-lg">
+                    <span class="text-lg font-semibold">一、新舊黨爭・貶至惠州</span>
+                    <svg class="w-6 h-6 rotate-icon text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="accordion-content">
+                    <h3 class="font-bold text-lg mb-2 text-[#7d7d52]">三次被貶</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700">
+                        <li>第一次：宋神宗元豐三年（1080）貶至黃州。→烏臺詩案</li>
+                        <li>第二次：宋哲宗紹聖元年（1094）貶至惠州。</li>
+                        <li>第三次：宋哲宗紹聖四年（1097）貶至儋州（海南島）。</li>
+                    </ul>
+                    <p class="mt-4">蘇軾的政治生涯飽受新舊黨爭所苦，三次被貶謫，處境一次比一次艱難。然而，這十幾年的流放生涯卻是他思想與文學的最高峰，心境也從「極力擺脫名利」轉變為「身世永相忘」。</p>
+                    <div class="mt-4 p-4 bg-gray-100 rounded-md border border-gray-200">
+                        <h4 class="font-bold text-md text-[#7d7d52]">新黨與舊黨</h4>
+                        <p class="text-sm text-gray-600">宋哲宗紹聖元年（1094），新黨再度崛起，奸相章惇掌權後，開始對「元祐黨人」進行迫害。御史趙挺之、來之邵等人不斷彈劾蘇軾，指控他所作的誥詞「謗譏先帝」。</p>
+                        <p class="text-sm text-gray-600 mt-2">儘管蘇軾已在當年閏四月接到被貶英州的誥命並立即出發，但章惇、蔡京等人仍在皇帝面前持續攻擊他，導致哲宗兩次加重對蘇軾的處分，最終將他貶為寧遠軍節度副使，謫居惠州。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Chapter 2 -->
+            <div class="accordion-item bg-stone-100">
+                <div class="accordion-header p-4 flex justify-between items-center bg-[#c7c7a3] text-gray-800 rounded-lg">
+                    <span class="text-lg font-semibold">二、遣散家人・獨赴嶺南</span>
+                    <svg class="w-6 h-6 rotate-icon text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="accordion-content">
+                    <p class="mb-4">蘇軾在五十九歲高齡前往氣候炎熱、疫病頻傳的嶺南。他重新安排隨行家人，只帶著幼子蘇遁、侍妾朝雲與兩名老婢前往惠州。</p>
+                    <h3 class="font-bold text-lg mb-2 text-[#7d7d52]">愛妾朝雲之死</h3>
+                    <p class="text-gray-700">朝雲原為歌女，後成為蘇軾的侍妾，兩人感情深厚。她跟隨蘇軾到惠州後，不幸於紹聖三年（1096）病逝，享年三十四歲。蘇軾為她寫下《墓誌銘》，並在她的墓地旁建了「六如亭」以紀念她。</p>
+                    <div class="mt-4 p-4 bg-gray-100 rounded-md border border-gray-200">
+                        <h4 class="font-bold text-md text-[#7d7d52]">一肚子不合時宜</h4>
+                        <p class="text-sm text-gray-600">朝雲的這句話，精準道出了蘇軾不隨波逐流的個性，也成為千古佳話。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chapter 3 -->
+            <div class="accordion-item bg-stone-100">
+                <div class="accordion-header p-4 flex justify-between items-center bg-[#c7c7a3] text-gray-800 rounded-lg">
+                    <span class="text-lg font-semibold">三、恬淡知足的心態</span>
+                    <svg class="w-6 h-6 rotate-icon text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="accordion-content">
+                    <p class="text-gray-700">蘇軾在惠州的心態達到了「出世」與「入世」的融合。他不再對政治抱持幻想，轉而更加關心百姓疾苦，並從悲涼中找到釋然。</p>
+                    <p class="text-gray-700 mt-4">他在哲學思想上也發生了重大轉變，擺脫了功名利祿的束縛，心境從黃州時期的「極力擺脫名利」轉變為「身世永相忘」。這種超脫的態度，讓他能夠坦然面對困境，尋求內心的平靜。</p>
+                    <div class="mt-4 p-4 bg-gray-100 rounded-md border border-gray-200">
+                        <h4 class="font-bold text-md text-[#7d7d52]">《過大庾嶺》</h4>
+                        <p class="text-sm text-gray-600">「浩然天地間，身世永相忘」</p>
+                        <p class="text-sm text-gray-600 mt-2">蘇軾在翻越大庾嶺、即將進入廣東時，寫下這句詩，展現了他高潔的志向和坦然的心境。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chapter 4 -->
+            <div class="accordion-item bg-stone-100">
+                <div class="accordion-header p-4 flex justify-between items-center bg-[#c7c7a3] text-gray-800 rounded-lg">
+                    <span class="text-lg font-semibold">四、徜徉山水・和陶詩發</span>
+                    <svg class="w-6 h-6 rotate-icon text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="accordion-content">
+                    <p class="mb-4 text-gray-700">在惠州，蘇軾的詩歌創作發生了顯著變化。他藉由山水美景忘卻過去的酸辛，並透過「和陶詩」來建構自己的精神家園。</p>
+                    <ul class="list-disc list-inside mt-4 space-y-1 text-gray-700">
+                        <li>在江山美景中忘卻故我。</li>
+                        <li>在和陶之中建構自己的精神家園。</li>
+                    </ul>
+                    <div class="mt-4 p-4 bg-gray-100 rounded-md border border-gray-200">
+                        <h4 class="font-bold text-md text-[#7d7d52]">什麼是「和陶詩」？</h4>
+                        <p class="text-sm text-gray-600">「和陶詩」並非單純的模仿，而是指蘇軾與陶淵明進行跨越時空的對話。蘇軾藉由和陶淵明的詩作，來抒發自己恬淡知足、安於逆境的心態，並以此建構自己的精神世界。這種寫作方式在蘇軾的貶謫生涯中扮演了重要的角色。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chapter 5 -->
+            <div class="accordion-item bg-stone-100">
+                <div class="accordion-header p-4 flex justify-between items-center bg-[#c7c7a3] text-gray-800 rounded-lg">
+                    <span class="text-lg font-semibold">五、嶺南風物的愛好</span>
+                    <svg class="w-6 h-6 rotate-icon text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="accordion-content">
+                    <p class="text-gray-700 mb-4">儘管嶺南在當時被視為「蠻瘼之邦」，但蘇軾對這裡的風物抱持著樂觀與好奇的態度。他不僅沒有被貶謫的惡劣環境擊倒，反而用詩文記錄下當地的風土人情與獨特物產。</p>
+                    <p class="text-gray-700 mt-4">對喜愛美食的蘇軾來說，嶺南豐富的荔枝、龍眼等水果為他的貶謫生活帶來了甜蜜與慰藉。他對荔枝的喜愛，也體現在他留下的詩作中，其中「日啖荔枝三百顆，不辭長作嶺南人」這句詩更是傳誦至今，成為他樂天精神的最佳寫照。</p>
+                </div>
+            </div>
+            
+            <!-- Chapter 6 -->
+            <div class="accordion-item bg-stone-100">
+                <div class="accordion-header p-4 flex justify-between items-center bg-[#c7c7a3] text-gray-800 rounded-lg">
+                    <span class="text-lg font-semibold">六、荔枝的相關記載</span>
+                    <svg class="w-6 h-6 rotate-icon text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="accordion-content">
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead>
+                                <tr>
+                                    <th class="px-6 py-3 bg-gray-50 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">朝代</th>
+                                    <th class="px-6 py-3 bg-gray-50 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">介紹</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">漢</td>
+                                    <td class="px-6 py-4 text-sm text-gray-700">荔枝的書寫最早可追溯至西漢，且在漢代也曾經有過移植嘗試。</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">六朝</td>
+                                    <td class="px-6 py-4 text-sm text-gray-700">四川南部開始產出荔枝，書寫內容也從簡單列名轉向更細緻的描述。</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">唐</td>
+                                    <td class="px-6 py-4 text-sm text-gray-700">唐代詩人均曾吟詠四川地區的荔枝，亦有楊貴妃喜食荔枝之軼事。</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">宋</td>
+                                    <td class="px-6 py-4 text-sm text-gray-700">蔡襄《荔枝譜》介紹了福建荔枝，使其名聲高過四川，並產生了以荔枝為主的特殊文化現象。</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">明清</td>
+                                    <td class="px-6 py-4 text-sm text-gray-700">文人撰寫荔枝譜，並形成以荔枝為號召的文人集社。</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const accordionHeaders = document.querySelectorAll('.accordion-header');
+
+            accordionHeaders.forEach(header => {
+                header.addEventListener('click', () => {
+                    const content = header.nextElementSibling;
+                    const isActive = header.classList.contains('active');
+
+                    // Close all other items
+                    accordionHeaders.forEach(h => {
+                        if (h !== header) {
+                            h.classList.remove('active');
+                            h.nextElementSibling.classList.remove('open');
+                        }
+                    });
+
+                    // Toggle the clicked item
+                    if (!isActive) {
+                        header.classList.add('active');
+                        content.classList.add('open');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
